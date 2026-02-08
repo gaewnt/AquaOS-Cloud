@@ -1,0 +1,35 @@
+# --- GERAL ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- SEGURANÇA (CRÍTICO) ---
+secrets.h
+firebase_options.dart
+key.properties
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+
+# --- ARQUIVOS DE BUILD (LIXO) ---
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# --- BINÁRIOS DO ESP32/ARDUINO ---
+*.bin
+*.elf
+*.hex
+*.map
+*.dis
+*.bootloader.bin
+*.partitions.bin
+
+# --- Logs e Arquivos Temporários ---
+*.log
+**/.kotlin/

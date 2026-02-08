@@ -1,0 +1,47 @@
+name: aquaos
+description: "App mobile oficial do projeto AquaOS Cloud. Controle de automação para aquários via Firebase."
+publish_to: 'none' # Impede upload acidental para o pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Ícones estilo iOS/Apple
+  cupertino_icons: ^1.0.8
+  
+  # --- FIREBASE (Backend) ---
+  firebase_core: ^3.0.0      # Núcleo do Firebase (ajustei para uma versão estável compatível)
+  firebase_database: ^11.0.0 # Realtime Database (ajustei para garantir compatibilidade)
+  
+  # --- UTILITÁRIOS ---
+  intl: ^0.19.0              # Essencial para formatar datas e horas no histórico
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # Gerador de Ícones do App
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  # Habilite esta seção se quiser usar a logo DENTRO do app (ex: na tela de login)
+  # assets:
+  #   - assets/icon/
+
+# --- CONFIGURAÇÃO DE ÍCONES (Launcher Icons) ---
+# Para gerar os ícones, rode no terminal: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#121212" # Fundo escuro para combinar com o tema
+  adaptive_icon_foreground: "assets/icon/logo.png"

@@ -1,0 +1,13 @@
+# --- FIREBASE SECRETS (NÃO SUBIR) ---
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+macos/Runner/GoogleService-Info.plist
+
+# --- ARQUIVOS PADRÃO FLUTTER ---
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
